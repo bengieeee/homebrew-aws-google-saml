@@ -9,13 +9,13 @@ class AwsGoogleSaml < Formula
   depends_on "python3"
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/80/99/3d79148462a1164fce48a1df29c524123caa9b3f54aebea08ce653094483/boto3-1.44.15.tar.gz"
-    sha256 "578f6f3c6fa240ab822978e10824643407e18f5e8cd88d7dec0872fc37e9a5d9"
+    url "https://files.pythonhosted.org/packages/40/8e/472c0a53a6b486096d699fd1b7470e1a799b68507827837df4c7364289a8/boto3-1.44.17.tar.gz"
+    sha256 "80d1c0e1df3194d3c4ef1cddec3eaa9a1cb05ac8b3d71f4551ee817334c6ca3a"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/0f/3a/bdcfa24510e0928fd9cb154aadb85a113a80e3b66d537efe134ecf1e011e/botocore-1.44.15.tar.gz"
-    sha256 "60a9b482f0a4ba662fb9f33fd5ace3e59ef3ae6046fd6020250837554e3dbafa"
+    url "https://files.pythonhosted.org/packages/b6/79/03635abae9b72f97dd13dd0b0a75f7bf20e44e7b6fa3770673d45d7cb8b7/botocore-1.44.17.tar.gz"
+    sha256 "3e1356f17ab45d2db18a34bfbf0a7830cd7997c30ef6e54d760d3eec58f49fcf"
   end
 
   resource "jmespath" do
